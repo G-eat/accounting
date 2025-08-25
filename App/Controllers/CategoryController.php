@@ -3,8 +3,9 @@ namespace App\Controllers;
 
 use Core\Controller;
 use App\Models\Category;
+use App\Controllers\Interfaces\CategoryControllerInterface;
 
-class CategoryController extends Controller {
+class CategoryController extends Controller implements CategoryControllerInterface {
     private Category $category;
     private string $userEmail;
 

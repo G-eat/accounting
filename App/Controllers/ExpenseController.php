@@ -6,8 +6,9 @@ use App\Models\Expense;
 use App\Models\Category;
 use App\Services\FilterValidationService;
 use App\Services\ExpenseValidationService;
+use App\Controllers\Interfaces\ExpenseControllerInterface;
 
-class ExpenseController extends Controller {
+class ExpenseController extends Controller implements ExpenseControllerInterface {
     private Expense $expense;
     private Category $category;
     private string $userEmail;
