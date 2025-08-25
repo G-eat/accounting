@@ -1,0 +1,6 @@
+# Ignore environment file
+.env
+
+# Ignore Composer dependencies
+/vendor/
+
