@@ -57,7 +57,7 @@ Built using a simple MVC pattern in PHP. This app allows users to register, log 
     -After completing the installation steps, you can start the PHP built-in server with:
     ```sh
     php -S localhost:8000
-  ```
+    ```
 
 Then open [http://localhost:8000](http://localhost:8000) in your browser.
 ---
