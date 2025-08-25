@@ -64,11 +64,13 @@ Then open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ## 📄 Infos
 
-- **SQL File:** [Download Link](https://github.com/G-eat/accounting/blob/main/DatabaseFiles/accounting.sql)
-- **DB Schema:** [View Schema](https://github.com/G-eat/accounting/blob/main/DatabaseFiles/DBSchema.pdf)
+- **SQL File:** [Download Link](https://github.com/G-eat/accounting/raw/main/DatabaseFiles/accounting.sql)  
+- **DB Schema:** [View Schema](https://github.com/G-eat/accounting/raw/main/DatabaseFiles/DBSchema.pdf)  
+  _(You can find these in the `DatabaseFiles` folder)_
 
-- **App Video:** [App Video](https://github.com/G-eat/accounting/blob/main/Videos/app.mp4)
-- **Code Video:** [Code Video](https://github.com/G-eat/accounting/blob/main/Videos/code.mp4)
+- **App Video:** [App Video](https://github.com/G-eat/accounting/raw/main/Videos/app.mp4)  
+- **Code Video:** [Code Video](https://github.com/G-eat/accounting/raw/main/Videos/code.mp4)  
+  _(You can find these in the `Videos` folder)_
 
 ---
 
